@@ -29,6 +29,15 @@ export function getToolsCate() {
         },
         {
           id: 1,
+          title: 'Nano ID生成器',
+          logo: '/images/logo/nanoid.svg',
+          desc: '批量生成NanoID，支持自定义字母表，自定义NanoID长度。',
+          url: '/nanoid/',
+          cateId: 2,
+          cate: '开发运维',
+        },
+        {
+          id: 1,
           title: 'UUID生成器',
           logo: '/images/logo/uuid.png',
           desc: '批量生成UUID',

@@ -132,6 +132,16 @@ export const constantRoute = [
     }
   },
   {
+    path: '/nanoid',
+    component: () => import('@/components/Tools/NanoID/NanoID.vue'),
+    name: 'nanoid',
+    meta: {
+      title: "Nano ID生成器",
+      keywords: 'Nano ID生成器,nanoid,nanoid生成,自定义Nano ID,随机ID生成',
+      description: '批量生成NanoID，支持自定义字母表，自定义NanoID长度。',
+    }
+  },
+  {
     path: '/uuid',
     component: () => import('@/components/Tools/UUID/UUID.vue'),
     name: 'uuid',

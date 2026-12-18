@@ -26,6 +26,7 @@ export function seoperender(){
             '/randompassword',
             '/urlencode',
             '/ascii',
+            '/nanoid',
             '/uuid',
             '/barrage',
             '/unit',

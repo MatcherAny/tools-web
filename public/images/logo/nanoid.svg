@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="Nano ID">
+  <defs>
+    <linearGradient id="bg" x1="20" y1="12" x2="180" y2="188" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#22d3ee"/>
+      <stop offset="0.55" stop-color="#3b82f6"/>
+      <stop offset="1" stop-color="#4338ca"/>
+    </linearGradient>
+  </defs>
+  <rect width="200" height="200" rx="48" fill="url(#bg)"/>
+  <path d="M58 146V54h20l44 54V54h20v92h-20l-44-54v54H58Z" fill="#fff"/>
+  <circle cx="158" cy="146" r="10" fill="#fde047"/>
+  <circle cx="158" cy="54" r="6" fill="#a5f3fc" opacity="0.85"/>
+</svg>

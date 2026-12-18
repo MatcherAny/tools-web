@@ -8,7 +8,8 @@
     "build": "vue-tsc --noEmit && node --max_old_space_size=8192 node_modules/vite/bin/vite.js build --mode development",
     "build:pro": "vue-tsc --noEmit && node --max_old_space_size=8192 node_modules/vite/bin/vite.js build --mode production",
     "preview": "vite preview",
-    "check:i18n": "node scripts/check-i18n.cjs"
+    "check:i18n": "node scripts/check-i18n.cjs",
+    "check:nanoid": "node scripts/check-nanoid.cjs"
   },
   "dependencies": {
     "@codemirror/commands": "^6.3.2",

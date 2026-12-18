@@ -1580,5 +1580,17 @@
   "服务器出现问题": "Server error",
   "无网络": "No network connection",
   "请输入正则表达式": "Enter a regular expression",
-  "html代码格式化": "HTML Formatter"
+  "html代码格式化": "HTML Formatter",
+  "Nano ID生成器": "Nano ID Generator",
+  "批量生成NanoID，支持自定义字母表，自定义NanoID长度。": "Generate Nano IDs in bulk with a custom alphabet and length.",
+  "字符表": "Character set",
+  "排除字符": "Exclude characters",
+  "排除字符:": "Excluded characters:",
+  "请输入排除字符": "Enter characters to exclude",
+  "可用字符：{count} 个": "Available characters: {count}",
+  "生成数量范围在1~1024": "Quantity must be between 1 and 1024",
+  "长度范围在1~256": "Length must be between 1 and 256",
+  "长度:": "Length:",
+  "可用字符为空，请选择字符表或调整排除字符": "No characters are available. Select a character set or adjust the excluded characters.",
+  "在线批量生成 Nano ID，支持自定义字符表、长度和排除字符。": "Generate Nano IDs online in bulk with a custom character set, length and excluded characters."
 }
