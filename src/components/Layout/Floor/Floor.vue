@@ -7,7 +7,7 @@ const currentYear: number = new Date().getFullYear();
 
 <template>
   <div class="w-full rounded-2xl z-10 p-5 text-center tech-footer">
-    <el-text>{{ t(appDesc) }}  © {{ currentYear }} <a href="https://github.com/naroat/tools-web" target="_blank" class="text-blue-700 tech-link">Tools-Web</a></el-text>
+    <el-text>{{ t(appDesc) }}  © {{ currentYear }} <a href="https://github.com/MatcherAny/tools-web" target="_blank" class="text-blue-700 tech-link">Tools-Web</a> <span class="mx-1">|</span> <a href="https://beian.miit.gov.cn/" target="_blank" rel="noopener noreferrer" class="text-blue-700 tech-link">皖ICP备2026048056号-1</a></el-text>
   </div>
 </template>
 

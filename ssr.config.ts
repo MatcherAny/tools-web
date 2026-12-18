@@ -5,6 +5,14 @@ import seoPrerender from "vite-plugin-seo-prerender";
 
 export function seoperender(){
     return seoPrerender({
+        // 生产构建的 SEO 预渲染需要 Chromium。Debian 上通过 PUPPETEER_EXECUTABLE_PATH=/usr/bin/chromium
+        // 指定系统浏览器；root 下运行 Chromium 需要 --no-sandbox。
+        puppeteer: {
+            ...(process.env.PUPPETEER_EXECUTABLE_PATH
+                ? { executablePath: process.env.PUPPETEER_EXECUTABLE_PATH }
+                : {}),
+            args: ['--no-sandbox', '--disable-setuid-sandbox', '--disable-dev-shm-usage'],
+        },
         routes: [
             '/',
             '/timetran',

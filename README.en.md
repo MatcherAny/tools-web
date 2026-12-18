@@ -13,7 +13,7 @@
 [![vue](https://img.shields.io/badge/any_text-3.3.10-origin?label=vue)](vue)
 [![tailwindcss](https://img.shields.io/badge/any_text-3.3.5-yellow?label=tailwindcss)](tailwindcss)
 [![elementplus](https://img.shields.io/badge/any_text-2.7-blue?label=element-plus)](elementplus)
-[![license](https://img.shields.io/github/license/naroat/tools-web)](LICENSE)
+[![license](https://img.shields.io/github/license/MatcherAny/tools-web)](LICENSE)
 </div>
 
 **Language:** [简体中文](README.md) | English
@@ -29,7 +29,7 @@
 
 ## Features
 
-Live site: <a href="https://tools.ranblogs.com" target="_blank">Tools-Web</a>
+Live site: <a href="https://tools.1w1.ren" target="_blank">Tools-Web</a>
 
 ## Getting Started
 
@@ -52,7 +52,7 @@ npm install pnpm -g
 Clone the repository:
 
 ```sh
-git clone --depth=1 https://github.com/naroat/tools-web.git
+git clone --depth=1 https://github.com/MatcherAny/tools-web.git
 ```
 
 Install dependencies:
